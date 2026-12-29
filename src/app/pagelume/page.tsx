@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import { Footer } from "@/components/footer";
-import { ThemeToggle } from "@/components/theme-toggle";
-import { PageLumeMark } from "@/components/pagelume/pagelume-mark";
+import { PageLumeTopBar } from "@/components/pagelume/pagelume-top-bar";
 import { PhoneShot } from "@/components/pagelume/phone-shot";
 
 const TITLE = "PageLume: an Android book reader";
@@ -81,41 +79,10 @@ function Lede({ children }: { children: ReactNode }) {
   );
 }
 
-function TopBar() {
-  return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6">
-        <div className="flex items-center gap-4">
-          <Link
-            href="/"
-            aria-label="Back to portfolio"
-            className="flex h-9 items-center gap-2 rounded-lg border border-border bg-card px-3 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Portfolio</span>
-          </Link>
-          <a href="#top" className="flex items-center gap-2.5 font-semibold text-foreground">
-            <PageLumeMark className="h-8 w-8" />
-            PageLume
-          </a>
-        </div>
-        <div className="flex items-center gap-6">
-          <nav className="hidden gap-6 text-sm text-muted-foreground md:flex" aria-label="On this page">
-            <a href="#look-up" className="hover:text-foreground">Look up</a>
-            <a href="#listen" className="hover:text-foreground">Listen</a>
-            <a href="#privacy" className="hover:text-foreground">Privacy</a>
-          </nav>
-          <ThemeToggle />
-        </div>
-      </div>
-    </header>
-  );
-}
-
 export default function PageLumePage() {
   return (
     <div id="top" className="flex min-h-screen flex-col bg-background text-foreground">
-      <TopBar />
+      <PageLumeTopBar />
       <main className="flex-1">
         <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-14 md:grid-cols-[1.2fr_0.8fr] md:py-20">
           <div>
@@ -238,6 +205,12 @@ export default function PageLumePage() {
               </div>
             ))}
           </dl>
+          <Link
+            href="/pagelume/privacy/"
+            className="mt-10 inline-block font-medium text-accent-strong underline underline-offset-4"
+          >
+            Read the full privacy policy
+          </Link>
         </section>
 
         <section className="border-t border-border">
