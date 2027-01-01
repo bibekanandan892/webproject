@@ -37,8 +37,9 @@ export default function ZenPrivacyPage() {
           <h2>In short</h2>
           <ul>
           <li>Zen keeps its data on your phone.</li>
-          <li>Zen has no ads, no analytics and no Zen account, and the developer has no server that receives your data.</li>
+          <li>Zen has no ads and no Zen account.</li>
           <li>Zen uploads your activity only if you turn on All devices sync. It then goes to your own Google Drive, which the developer can’t see.</li>
+          <li>Zen sends crash reports and usage statistics only if you say yes. They never include which apps, websites or channels you use, or anything you type.</li>
           <li>Your data is never sold.</li>
           </ul>
           <h2>What Zen uses on your phone</h2>
@@ -83,6 +84,14 @@ export default function ZenPrivacyPage() {
           <p>If you use Zen on a computer with the same account, the phone also downloads that computer’s timeline to show your day across both.</p>
           <p>Zen may ask Google for the email address of the account you connected. It is kept on your phone, to show which account is in use.</p>
           <p>Zen’s use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+          <h2>Crash reports and usage statistics (optional)</h2>
+          <p>Zen asks once if you want to share these. Nothing is sent unless you say yes, and you can change either one at any time in Zen’s Settings, under Crash reports and usage statistics. They go to Google Firebase, which processes them for the developer. The developer uses them only to fix and improve Zen.</p>
+          <ul>
+          <li><strong>Usage statistics (Google Analytics for Firebase):</strong> which of Zen’s own screens you open, which Zen features you turn on or off, when and how long Zen is open, your phone’s model, language, and Android and Zen versions, your approximate location (such as city or country), and a random ID for this installation.</li>
+          <li><strong>Crash reports (Firebase Crashlytics):</strong> where in Zen’s code it failed or stopped responding, your phone’s model and state (such as free memory), the Android and Zen versions, and random installation IDs. Zen removes the error’s message first, because it could contain something personal.</li>
+          </ul>
+          <p>They never include the apps, websites or channels you use, your notifications, calendar, reminders or photo, or anything you type. Zen doesn’t use your advertising ID, and the statistics are not used for ads.</p>
+          <p>Google keeps crash reports for 90 days. Usage statistics linked to the random ID are kept for up to 14 months. If you turn usage statistics off, Zen stops sending them and resets that ID on your phone. If you turn crash reports off, reports that were not sent yet are deleted.</p>
           <h2>Other connections</h2>
           <ul>
           <li><strong>Time check:</strong> when syncing, Zen may ask google.com for the correct time. No activity data is sent, but Google can see your IP address, as with any connection.</li>
@@ -91,9 +100,9 @@ export default function ZenPrivacyPage() {
           <li><strong>Automatic tagging:</strong> if you add the optional AI model, it runs on your phone. App, site, channel and video names are not sent anywhere for it.</li>
           </ul>
           <h2>Sharing</h2>
-          <p>The developer doesn’t receive your data, so doesn’t sell it or share it with anyone. If you turn on sync, Google stores your files under your own Google account and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+          <p>The developer receives only the crash reports and usage statistics you choose to share, and doesn’t sell them or share them with anyone except Google, which processes them. If you turn on sync, Google stores your files under your own Google account and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
           <h2>Security</h2>
-          <p>Data on your phone is kept in Zen’s private app storage, which Android keeps apart from other apps, and Zen turns off Android’s cloud backup for it. Uploads to Google Drive use an encrypted connection (HTTPS). No method is perfectly secure, so keep your phone locked and your Google account protected.</p>
+          <p>Data on your phone is kept in Zen’s private app storage, which Android keeps apart from other apps, and Zen turns off Android’s cloud backup for it. Uploads to Google Drive and Firebase use an encrypted connection (HTTPS). No method is perfectly secure, so keep your phone locked and your Google account protected.</p>
           <h2>How long data is kept, and how to delete it</h2>
           <ul>
           <li><strong>On your phone:</strong> data stays until you delete it. Detailed battery readings are normally removed after about 90 days; daily summaries stay. If battery backup is on, readings not backed up yet are kept longer.</li>
@@ -101,7 +110,7 @@ export default function ZenPrivacyPage() {
           <li><strong>In Google Drive:</strong> synced files stay until you delete them. Uninstalling Zen or tapping Disconnect doesn’t remove them. To delete them, open Google Drive on the web, then Settings → Manage apps → Zen → Delete hidden app data.</li>
           <li><strong>To remove Zen’s access to your Google account:</strong> open your Google Account’s list of connected third-party apps and remove Zen.</li>
           </ul>
-          <p>The developer has no copy of your data, so can’t view or delete it for you, but will help you with these steps if you write to the address above.</p>
+          <p>The developer has no copy of the data on your phone or in your Google Drive, so can’t view or delete it for you, but will help you with these steps if you write to the address above. Crash reports and usage statistics carry no name or email address. To ask about them, write to the same address.</p>
           <h2>Children</h2>
           <p>Zen is not meant for children and doesn’t knowingly collect data from them.</p>
           <h2>Changes</h2>
