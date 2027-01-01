@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Database, EyeOff, CloudOff } from "lucide-react";
 import { ZenSection } from "./zen-section";
 
@@ -82,6 +83,14 @@ export function ZenPrivacy() {
           </details>
         ))}
       </div>
+
+      <p className="mt-6 text-sm text-muted-foreground">
+        The full details are in the{" "}
+        <Link href="/zen/privacy/" className="underline hover:text-foreground">
+          privacy policy
+        </Link>
+        .
+      </p>
     </ZenSection>
   );
 }
