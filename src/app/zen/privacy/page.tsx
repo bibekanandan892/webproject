@@ -50,7 +50,7 @@ export default function ZenPrivacyPage() {
           <tr><td>The apps on your phone</td><td>To show and open them, and to remember your favourites, folders, tags and limits.</td></tr>
           <tr><td>App usage: which apps you used and when (Usage access)</td><td>To show your screen time, timeline and patterns.</td></tr>
           <tr><td>The app on screen, and when the screen turns on, off or is unlocked (Accessibility access, called Zen Focus)</td><td>For wait timers, limits, blocks, tags, the camera ring and screen-free breaks. See the next section.</td></tr>
-          <tr><td>Websites: the site’s name, such as example.com, and when you were on it (Accessibility access, only with website time on)</td><td>To show the time you spend on each site.</td></tr>
+          <tr><td>Websites: the site’s name, such as example.com, and when you were on it (Accessibility access, only with website time on). <strong>Not in the Google Play version</strong></td><td>To show the time you spend on each site.</td></tr>
           <tr><td>YouTube: the channel and title of a playing video, and when you watched (Notification access, only with YouTube time on)</td><td>To show your watch time and help you tag channels.</td></tr>
           <tr><td>Notifications from the apps you choose to filter: title, text and time (Notification access)</td><td>To move them out of the status bar into Zen’s inbox. Zen keeps the newest 200. Notifications from other apps are not saved.</td></tr>
           <tr><td>Calendar events: title and time (Calendar permission)</td><td>To show your next event on the home screen.</td></tr>
@@ -67,7 +67,7 @@ export default function ZenPrivacyPage() {
           <ul>
           <li>sees which app is open, even when Zen itself is closed;</li>
           <li>checks whether YouTube Shorts are on screen, if you turned on YouTube time or the Shorts block;</li>
-          <li>reads Chrome’s address bar, in Incognito tabs too, if you turned on website time. It keeps only the site’s name, not the full address or the page;</li>
+          <li>reads Chrome’s address bar, in Incognito tabs too, if you turned on website time. It keeps only the site’s name, not the full address or the page. The Google Play version doesn’t have website time and doesn’t read Chrome;</li>
           <li>takes one picture of the screen when you swipe up, if you turned on Zen’s navigation gestures and their animation. The picture is used for that animation and is never saved or sent;</li>
           <li>shows its own screens over other apps, and can go back, go home, open recent apps or notifications, and lock the screen.</li>
           </ul>
@@ -76,7 +76,7 @@ export default function ZenPrivacyPage() {
           <p>All devices sync is off until you turn it on and connect your Google account. Zen can then use only its own hidden folder in your Google Drive. It can’t see your other Drive files.</p>
           <p>Zen stores there:</p>
           <ul>
-          <li>a timeline of when and for how long you used each app, website and YouTube channel, including Shorts, with your tags, your corrected times and screen-free time;</li>
+          <li>a timeline of when and for how long you used each app and YouTube channel, including Shorts, and each website if you use website time (not in the Google Play version), with your tags, your corrected times and screen-free time;</li>
           <li>your phone’s model, a random ID for its history, and a scrambled code that tells this phone apart from another one;</li>
           <li>your battery history, if battery backup is on. You can turn this off separately.</li>
           </ul>
