@@ -15,8 +15,8 @@ const STATEMENTS = [
   },
   {
     icon: EyeOff,
-    title: "No analytics, no Zen account",
-    desc: "No tracking SDK and nothing sent anywhere just to watch how you use the app.",
+    title: "No ads, no Zen account",
+    desc: "On Android, crash reports and usage statistics are sent only if you say yes, and never name the apps or sites you use.",
   },
 ];
 
@@ -48,7 +48,7 @@ export function ZenPrivacy() {
     <ZenSection
       id="privacy"
       eyebrow="Private by design"
-      title="No analytics. Nothing leaves unless you say so."
+      title="Nothing leaves unless you say so."
       lede="Every permission below is optional, requested only when you turn on the feature that needs it — and each one does less than you'd guess."
       tone="surface"
     >
